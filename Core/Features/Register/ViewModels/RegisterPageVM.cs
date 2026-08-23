@@ -1,4 +1,3 @@
-
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 
@@ -14,8 +13,13 @@ public partial class RegisterPageVM : ObservableObject
 
 
     [RelayCommand]
-    public void Register()
+    public async Task Register()
     {
-        Console.WriteLine($"Name: {Name}, Email: {Email}");
+        var navigationParameters = new Dictionary<string, object>
+        {
+            { "Name", Name }
+        };
+
+        await Shell.Current.GoToAsync("RegisterResultPage", navigationParameters);
     }
 }
