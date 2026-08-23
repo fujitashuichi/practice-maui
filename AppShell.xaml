@@ -8,12 +8,12 @@
 
     <ShellContent
         Title="Home"
-        ContentTemplate="{DataTemplate local:Views.MainPage}"
+        ContentTemplate="{DataTemplate local:Features.Home.Views.MainPage}"
         Route="MainPage" />
 
     <ShellContent
         Title="Register"
-        ContentTemplate="{DataTemplate local:Views.RegisterPage}"
+        ContentTemplate="{DataTemplate local:Features.Register.Views.RegisterPage}"
         Route="RegisterPage" />
 
 </Shell>
