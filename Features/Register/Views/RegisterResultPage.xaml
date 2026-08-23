@@ -6,7 +6,7 @@
 
     <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
         <Label Text="登録が完了しました" />
-        <Label Text="{Binding Name, StringFormat=`ようこそ、{0}さん`}" />
+        <Label Text="{Binding Name, StringFormat='ようこそ、{0}さん'}" />
     </VerticalStackLayout>
 
 </ContentPage>
