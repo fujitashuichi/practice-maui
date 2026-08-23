@@ -7,12 +7,21 @@
 
     <VerticalStackLayout Spacing="15" Padding="30">
         <Label Text="Name" />
-        <Entry Placeholder="Type your name." Text="{Binding Name, Mode=TwoWay}" />
+        <Entry
+            Placeholder="Type your name."
+            Text="{Binding Name, Mode=TwoWay}"
+            IsEnabled="{Binding CanSubmit}" />
 
         <Label Text="Email" />
-        <Entry Placeholder="Type your E-mail." Text="{Binding Email, Mode=TwoWay}" />
+        <Entry
+            Placeholder="Type your E-mail."
+            Text="{Binding Email, Mode=TwoWay}"
+            IsEnabled="{Binding CanSubmit}" />
 
-        <Button Command="{Binding RegisterCommand}" Text="Submit" />
+        <Button
+            Command="{Binding RegisterCommand}"
+            IsEnabled="{Binding CanSubmit}"
+            Text="Submit" />
     </VerticalStackLayout>
 
 </ContentPage>

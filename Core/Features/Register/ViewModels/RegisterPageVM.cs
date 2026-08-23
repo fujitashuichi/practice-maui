@@ -11,15 +11,32 @@ public partial class RegisterPageVM : ObservableObject
     [ObservableProperty]
     private string _email = string.Empty;
 
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(CanSubmit))]
+    private bool _isBusy;
+
+    public bool CanSubmit => !_isBusy;
 
     [RelayCommand]
     public async Task Register()
     {
-        var navigationParameters = new Dictionary<string, object>
-        {
-            { "Name", Name }
-        };
+        if (IsBusy) return;
 
-        await Shell.Current.GoToAsync("RegisterResultPage", navigationParameters);
+        try {
+            IsBusy = true;
+
+            await Task.Delay(2000);
+
+            var navigationParameters = new Dictionary<string, object>
+            {
+                { "Name", Name }
+            };
+
+            await Shell.Current.GoToAsync("RegisterResultPage", navigationParameters);
+        }
+        finally
+        {
+            IsBusy = false;
+        }
     }
 }
