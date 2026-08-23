@@ -1,8 +1,8 @@
+
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 
-
-namespace MauiApp1.Core.ViewModels;
+namespace MauiApp1.Core.Features.Register.ViewModels;
 
 public partial class RegisterPageVM : ObservableObject
 {

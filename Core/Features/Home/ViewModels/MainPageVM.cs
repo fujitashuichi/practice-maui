@@ -2,7 +2,7 @@ using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 
 
-namespace MauiApp1.Core.ViewModels;
+namespace MauiApp1.Core.Features.Home.ViewModels;
 
 public partial class MainPageVM : ObservableObject
 {

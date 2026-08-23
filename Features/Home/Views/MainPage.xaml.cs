@@ -1,6 +1,6 @@
-﻿using MauiApp1.Core.ViewModels;
+﻿using MauiApp1.Core.Features.Home.ViewModels;
 
-namespace MauiApp1.Views;
+namespace MauiApp1.Features.Home.Views;
 
 public partial class MainPage : ContentPage
 {

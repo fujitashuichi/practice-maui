@@ -1,6 +1,6 @@
-using MauiApp1.Core.ViewModels;
+using MauiApp1.Core.Features.Register.ViewModels;
 
-namespace MauiApp1.Views;
+namespace MauiApp1.Features.Register.Views;
 
 public partial class RegisterPage : ContentPage
 {
