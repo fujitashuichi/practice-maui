@@ -1,7 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
 	xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-	x:Class="MauiApp1.Features.Home.Views.MainPage">
+	xmlns:vm="clr-namespace:MauiApp1.Features.Home.ViewModels"
+	xmlns:sharedMessageView="clr-namespace:MauiApp1.Shared.Messages.Views"
+	x:Class="MauiApp1.Features.Home.Views.MainPage"
+	x:DataType="vm:MainPageVM">
 
 	<ScrollView>
 		<VerticalStackLayout
@@ -25,6 +28,12 @@
 			<Button
 				Text="Clear"
 				Command="{Binding ClearTextCommand}" />
+
+			<sharedMessageView:MessageCardView
+				Message="これは部品化されたMessageViewです。"
+				PrimaryColor="LightGreen" />
+
+			<Label Text="これはLabelです。" />
 		</VerticalStackLayout>
 	</ScrollView>
 

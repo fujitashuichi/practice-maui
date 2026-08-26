@@ -1,6 +1,6 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 
-namespace MauiApp1.Core.Features.Register.ViewModels;
+namespace MauiApp1.Features.Register.ViewModels;
 
 [QueryProperty(nameof(Name), "Name")]
 public partial class RegisterResultPageVM : ObservableObject
