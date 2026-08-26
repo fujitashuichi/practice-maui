@@ -1,7 +1,7 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 
-namespace MauiApp1.Core.Features.Register.ViewModels;
+namespace MauiApp1.Features.Register.ViewModels;
 
 public partial class RegisterPageVM : ObservableObject
 {
@@ -17,7 +17,7 @@ public partial class RegisterPageVM : ObservableObject
 
     public bool CanSubmit => !_isBusy;
 
-    [RelayCommand]
+    [RelayCommand(CanExecute = nameof(CanSubmit))]
     public async Task Register()
     {
         if (IsBusy) return;
@@ -25,6 +25,7 @@ public partial class RegisterPageVM : ObservableObject
         try {
             IsBusy = true;
 
+            // 通信処理時間のダミー
             await Task.Delay(2000);
 
             var navigationParameters = new Dictionary<string, object>

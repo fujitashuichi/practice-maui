@@ -1,4 +1,4 @@
-using MauiApp1.Core.Features.Register.ViewModels;
+using MauiApp1.Features.Register.ViewModels;
 
 namespace MauiApp1.Features.Register.Views;
 
